@@ -1,4 +1,4 @@
-# OmniCMS Quick Reference Guide
+# OmniCMS Guide
 
 **This guide is for internal users of OmniCMS and is based on the most frequenly asked questions.**
 
