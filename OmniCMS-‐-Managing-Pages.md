@@ -1,9 +1,87 @@
+# Managing Pages
 
-## Managing Pages
+## Log in to Edit a Page
 
-**Log in to Edit a Page:**
+**Overview**
 
-To log in to OmniCMS, navigate to the webpage you want to edit and click the copyright (©) symbol in the footer.
+This section demonstrates how to log into OmniCMS directly from the webpage you intend to edit, allowing for immediate access to the page's content.
+
+**Prerequisites**
+
+Ensure you have your OmniCMS username and password, along with editing permissions for the specific webpage.
+
+**Instructions**
+
+- Navigate to the live webpage you want to edit using your web browser.
+- Scroll to the bottom of the page to locate the footer section
+- In the footer, click on the copyright symbol "©" to initiate the login process.
+- Enter your OmniCMS credentials when prompted. Upon successful login, you will be redirected to the editable version of the page you selected.
+
+
+**Example**
+
+ For instance, if you're tasked with updating the "About Us" page on your site, navigate to the live "About Us" page, click the "©" symbol in the footer, and log in. You'll then access the "About Us" page in edit mode, ready for updates.
+
+**Result**
+
+After logging in, After logging in, you'll be directed to the page you want to edit.
+
+
+
+
+---
+
+## Creating a Page  
+
+### Overview
+
+This action will create a new webpage. 
+
+### Prerequisites  
+
+Must be logged into OmniCMS and have permission to add a new page. 
+
+
+### Instructions  
+
+1. Go to the **Content** menu at the top of the screen. 
+
+![Content Menu](https://raw.githubusercontent.com/cdpearsontx/cms-quick-reference/refs/heads/main/images/omnicms-content-dropdown.jpg)
+
+2. Select **Pages** from the drop-down menu
+
+![Pages options from the content drop-down menu](https://raw.githubusercontent.com/cdpearsontx/cms-quick-reference/refs/heads/main/images/omnicms-content-dropdown-new-page.jpg)
+
+3. Navigate to the section where you wish to create a new page. 
+
+**Example** home>directory>userpages>
+
+4. On the top right side of the page, click the **+New** button and choose "New Interior Page"
+
+![New Interior Page](https://raw.githubusercontent.com/cdpearsontx/cms-quick-reference/refs/heads/main/images/omnicms-new-page.jpg)
+
+5. On the *New Interior Page** window type the page title, a description, keywords for search, and a file name that is all lower case no spaces (dashes may be used). 
+
+![New Interior Page Fields](https://raw.githubusercontent.com/cdpearsontx/cms-quick-reference/refs/heads/main/images/omnicms-new-interior-page.JPG)
+
+6. The "Interior Page Options" should be left as default. 
+
+### Result  
+
+A new blank webpage will be created.   
+
+---
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
